@@ -1,0 +1,74 @@
+[
+  {
+    "id": "EV-TREND-001",
+    "topic": "Global EV Market Trends 2024-2025",
+    "category": "Market Trends",
+    "content": "Global electric vehicle sales reached 17.1 million units in 2024, representing a 25% increase over 2023. China remained the dominant market with 60% of global EV sales, followed by Europe at 22% and North America at 11%. Battery electric vehicles (BEVs) accounted for 70% of total EV sales, while plug-in hybrids (PHEVs) made up the remaining 30%. Key growth drivers include declining battery costs (now below $100/kWh at pack level for leading manufacturers), expanding charging infrastructure (2.7 million public chargers globally), and increasingly stringent emission regulations in the EU, China, and California. The average EV price dropped 15% year-over-year, reaching near-parity with ICE equivalents in several segments."
+  },
+  {
+    "id": "EV-TREND-002",
+    "topic": "US EV Market Dynamics",
+    "category": "Market Trends",
+    "content": "The US EV market reached 1.9 million units in 2024, representing approximately 9.5% of total new vehicle sales. Tesla maintained market leadership but saw its share decline from 55% to 49% as competition intensified. Notable gainers included Hyundai-Kia (capturing 11% of US EV market), GM (8%), and Ford (6%). The Inflation Reduction Act's tax credits continued to influence purchasing decisions, with $7,500 credits available for qualifying vehicles assembled in North America. Average EV transaction prices fell to $50,798, down from $56,437 in 2023, narrowing the gap with average ICE transaction prices of $48,247. Charging infrastructure expanded to 186,000 public charging ports, though gaps remained in rural areas and multi-unit dwellings."
+  },
+  {
+    "id": "BATTERY-001",
+    "topic": "Battery Technology Evolution",
+    "category": "Technology",
+    "content": "Lithium-iron-phosphate (LFP) batteries continued gaining market share in 2024, now powering 40% of global EVs compared to 30% in 2023. LFP's advantages include lower cost ($60-70/kWh vs $100-110/kWh for NMC), longer cycle life, better thermal stability, and no reliance on cobalt or nickel. CATL and BYD dominate LFP production. Solid-state batteries remain in development with Toyota, Samsung SDI, and QuantumScape targeting mass production by 2027-2028. Current solid-state prototypes demonstrate 500+ mile range and 10-minute fast charging capability but face manufacturing scalability challenges. Silicon-anode batteries from companies like Amprius and Sila Nano are entering production, offering 20-40% energy density improvement over conventional graphite anodes."
+  },
+  {
+    "id": "AV-001",
+    "topic": "Autonomous Driving Progress",
+    "category": "Technology",
+    "content": "Level 2+ autonomous driving features became standard on 45% of new vehicles sold in 2024, up from 32% in 2023. Tesla's Full Self-Driving (FSD) v12 transitioned to an end-to-end neural network approach, showing significant improvement in urban driving scenarios but still requiring driver supervision. Waymo expanded its robotaxi service to San Francisco, Phoenix, Los Angeles, and Austin, completing over 100,000 paid rides per week. GM's Cruise resumed limited operations after a 2023 suspension. Mercedes-Benz received Level 3 approval for its Drive Pilot system in Nevada and California, allowing hands-free driving at speeds up to 40 mph. The NHTSA issued updated guidelines for automated driving systems, requiring manufacturers to report crashes involving Level 2+ systems within 24 hours."
+  },
+  {
+    "id": "NISSAN-001",
+    "topic": "Nissan Strategic Position and Challenges",
+    "category": "Company Analysis",
+    "content": "Nissan faces significant strategic challenges as it navigates the EV transition. Despite being an EV pioneer with the Leaf (launched 2010), the company has fallen behind in the BEV race. The Ariya, Nissan's flagship EV crossover, has underperformed sales expectations with approximately 43,600 units sold in 2024 in the US compared to Hyundai Ioniq 5's 83,100 units. Nissan's 'Ambition 2030' plan targets 23 electrified models by 2030, including 15 BEVs. The Renault-Nissan-Mitsubishi Alliance restructuring in 2023 reduced Renault's stake from 43% to 15%, giving Nissan more operational independence. Key risks include declining Leaf sales (28,400 units in 2024, down 22% YoY), heavy dependence on the aging Rogue platform, and limited presence in the fast-growing Chinese EV market where domestic manufacturers dominate."
+  },
+  {
+    "id": "TESLA-001",
+    "topic": "Tesla Market Position and Strategy",
+    "category": "Company Analysis",
+    "content": "Tesla delivered 1.81 million vehicles globally in 2024, a 3% increase over 2023 but significantly below the company's growth targets. The Model Y remained the world's best-selling vehicle (any powertrain) for the second consecutive year with 1.2 million units. Tesla's US market share declined to 49% of BEV sales as competition intensified across all segments. The company's competitive moat includes its Supercharger network (now opened to other manufacturers via NACS adoption), vertically integrated manufacturing, leading battery technology partnerships, and software-driven revenue through FSD subscriptions ($99/month). Risks include CEO distraction, brand perception challenges, increasing competition from Chinese manufacturers (BYD surpassed Tesla in total EV sales including PHEVs), margin compression from price cuts, and regulatory scrutiny of Autopilot/FSD safety claims."
+  },
+  {
+    "id": "TOYOTA-001",
+    "topic": "Toyota Hybrid Dominance and EV Catch-up",
+    "category": "Company Analysis",
+    "content": "Toyota maintained its position as the world's largest automaker by volume in 2024 with 10.3 million vehicles sold globally. The company's hybrid strategy proved commercially successful, with hybrid models representing 35% of US sales and growing. The RAV4 Hybrid and Camry Hybrid dominated their respective segments. However, Toyota's BEV strategy lagged competitors significantly. The bZ4X, Toyota's primary BEV offering, sold only 24,300 units in the US in 2024. Toyota announced a revised BEV strategy targeting 1.5 million BEV sales by 2026, down from its previous 3.5 million target, while doubling down on hybrids and hydrogen fuel cells. The company invested $13.6 billion in battery technology including solid-state development with a target of 2027 mass production. Critics argue Toyota's multi-technology approach (BEV, PHEV, HEV, FCEV, hydrogen ICE) spreads resources too thin compared to pure BEV competitors."
+  },
+  {
+    "id": "RIVIAN-001",
+    "topic": "Rivian Growth and Challenges",
+    "category": "Company Analysis",
+    "content": "Rivian produced 57,232 vehicles in 2024, a 7% increase over 2023 but below analyst expectations. The R1T pickup and R1S SUV gained a loyal following in the premium adventure vehicle segment but remained niche products due to high prices ($71,000-$78,000). Rivian's R2 platform, targeting a $45,000 price point, is scheduled for production in 2026 at the company's Normal, Illinois plant, with a second factory in Georgia delayed. Amazon's delivery van program provided stable revenue but margins remained negative. Rivian reported a net loss of $5.4 billion in 2024, though per-unit losses improved from $33,000 to $28,000. The company held $7.9 billion in cash reserves at year-end. A strategic partnership with Volkswagen, announced in 2024, includes up to $5 billion in investment and technology sharing for VW's next-generation EV platform."
+  },
+  {
+    "id": "CHARGING-001",
+    "topic": "EV Charging Infrastructure",
+    "category": "Infrastructure",
+    "content": "The US public EV charging network reached 186,000 ports across 68,000 stations in 2024. DC fast chargers grew 40% year-over-year to 32,000 ports. Tesla's Supercharger network remained the most reliable with 99.5% uptime, compared to 78% average uptime for CCS networks. The adoption of NACS (North American Charging Standard, formerly Tesla's connector) by Ford, GM, Rivian, Mercedes, and others began in 2024, with adapters and native NACS ports rolling out. Federal NEVI (National EV Infrastructure) funding deployed $2.1 billion for highway corridor charging but faced delays due to permitting and grid connection challenges. Home charging remained the primary charging method for 80% of EV owners, with Level 2 charger installation averaging $1,200-$2,500."
+  },
+  {
+    "id": "MOBILITY-001",
+    "topic": "Shared Mobility and Fleet Electrification",
+    "category": "Mobility Services",
+    "content": "The global shared mobility market reached $280 billion in 2024. Ride-hailing (Uber, Lyft) represented the largest segment at $130 billion, followed by car-sharing at $12 billion. Fleet electrification accelerated with Amazon targeting 100,000 electric delivery vans by 2025, FedEx committing to all-electric pickup and delivery fleet by 2040, and UPS deploying 10,000 electric vehicles. Autonomous ride-hailing services expanded with Waymo completing 100,000+ weekly rides in four cities. The average cost per mile for fleet EVs dropped to $0.08 (electricity) vs $0.15 (gasoline), though higher upfront costs and charging infrastructure requirements remained barriers for smaller fleet operators. Mobility-as-a-Service (MaaS) platforms integrating public transit, ride-hailing, bike-sharing, and scooters gained traction in European cities."
+  },
+  {
+    "id": "REGULATION-001",
+    "topic": "Emissions Regulations and Policy",
+    "category": "Regulation",
+    "content": "The EPA finalized its strongest-ever vehicle emissions standards in 2024, targeting 50-52% EV share of new vehicle sales by 2030 and 67% by 2032. California's Advanced Clean Cars II regulation mandates 100% zero-emission new vehicle sales by 2035, with 17 other states adopting the same standard. The EU's Euro 7 emission standard takes effect in 2025 for new type approvals, with stricter real-world driving emission limits. China's NEV (New Energy Vehicle) mandate requires 38% of new vehicle sales to be NEVs by 2025. These regulations create a regulatory floor that supports EV demand regardless of consumer preference shifts. The IRA's EV tax credits ($7,500 for new EVs, $4,000 for used EVs) continued to influence purchasing decisions but faced uncertainty around future political administration changes."
+  },
+  {
+    "id": "SUPPLY-001",
+    "topic": "Automotive Supply Chain Dynamics",
+    "category": "Supply Chain",
+    "content": "The semiconductor shortage that plagued the auto industry since 2020 largely resolved by mid-2024, with chip lead times normalizing to 12-14 weeks from a peak of 52+ weeks. However, new supply chain challenges emerged around critical battery minerals. Lithium prices dropped 75% from their 2022 peak due to oversupply from Australian and South American mines, benefiting EV manufacturers' margins. Cobalt and nickel prices remained volatile. The US Inflation Reduction Act's domestic content requirements for battery materials spurred $92 billion in announced battery manufacturing investments in North America since 2022. China controlled 77% of global lithium-ion battery cell production, though this share is projected to decline to 65% by 2027 as North American and European gigafactories come online."
+  }
+]

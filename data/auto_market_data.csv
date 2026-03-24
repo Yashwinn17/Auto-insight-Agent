@@ -1,0 +1,65 @@
+manufacturer,model,category,year,quarter,units_sold,avg_price,market_share_pct,powertrain,segment
+Tesla,Model Y,SUV,2024,Q1,68500,52990,8.2,BEV,Premium
+Tesla,Model Y,SUV,2024,Q2,71200,51490,8.5,BEV,Premium
+Tesla,Model Y,SUV,2024,Q3,65800,50990,7.8,BEV,Premium
+Tesla,Model Y,SUV,2024,Q4,78900,49990,9.1,BEV,Premium
+Tesla,Model 3,Sedan,2024,Q1,42300,38990,5.1,BEV,Premium
+Tesla,Model 3,Sedan,2024,Q2,45600,39990,5.4,BEV,Premium
+Tesla,Model 3,Sedan,2024,Q3,38900,38490,4.6,BEV,Premium
+Tesla,Model 3,Sedan,2024,Q4,51200,40990,5.9,BEV,Premium
+Toyota,RAV4,SUV,2024,Q1,89200,32450,10.7,Hybrid,Mass Market
+Toyota,RAV4,SUV,2024,Q2,92500,32890,11.0,Hybrid,Mass Market
+Toyota,RAV4,SUV,2024,Q3,87600,33100,10.4,Hybrid,Mass Market
+Toyota,RAV4,SUV,2024,Q4,95100,33450,11.0,Hybrid,Mass Market
+Toyota,Camry,Sedan,2024,Q1,72100,28900,8.6,Hybrid,Mass Market
+Toyota,Camry,Sedan,2024,Q2,68900,29200,8.2,Hybrid,Mass Market
+Toyota,Camry,Sedan,2024,Q3,65400,29500,7.8,Hybrid,Mass Market
+Toyota,Camry,Sedan,2024,Q4,71800,29100,8.3,Hybrid,Mass Market
+Ford,F-150,Truck,2024,Q1,178500,55990,21.4,ICE,Mass Market
+Ford,F-150,Truck,2024,Q2,182300,56400,21.7,ICE,Mass Market
+Ford,F-150,Truck,2024,Q3,169800,56900,20.2,ICE,Mass Market
+Ford,F-150,Truck,2024,Q4,191200,57200,22.1,ICE,Mass Market
+Ford,Mustang Mach-E,SUV,2024,Q1,12800,42995,1.5,BEV,Premium
+Ford,Mustang Mach-E,SUV,2024,Q2,14200,43995,1.7,BEV,Premium
+Ford,Mustang Mach-E,SUV,2024,Q3,11900,42495,1.4,BEV,Premium
+Ford,Mustang Mach-E,SUV,2024,Q4,15600,44990,1.8,BEV,Premium
+Hyundai,Ioniq 5,SUV,2024,Q1,18900,41450,2.3,BEV,Premium
+Hyundai,Ioniq 5,SUV,2024,Q2,21300,42650,2.5,BEV,Premium
+Hyundai,Ioniq 5,SUV,2024,Q3,19800,41900,2.4,BEV,Premium
+Hyundai,Ioniq 5,SUV,2024,Q4,23100,43200,2.7,BEV,Premium
+Nissan,Rogue,SUV,2024,Q1,52300,30800,6.3,ICE,Mass Market
+Nissan,Rogue,SUV,2024,Q2,48900,31200,5.8,ICE,Mass Market
+Nissan,Rogue,SUV,2024,Q3,51200,31500,6.1,ICE,Mass Market
+Nissan,Rogue,SUV,2024,Q4,53800,31800,6.2,ICE,Mass Market
+Nissan,Leaf,Sedan,2024,Q1,8200,28600,1.0,BEV,Mass Market
+Nissan,Leaf,Sedan,2024,Q2,7500,28400,0.9,BEV,Mass Market
+Nissan,Leaf,Sedan,2024,Q3,6800,28200,0.8,BEV,Mass Market
+Nissan,Leaf,Sedan,2024,Q4,5900,27990,0.7,BEV,Mass Market
+Nissan,Ariya,SUV,2024,Q1,9800,43190,1.2,BEV,Premium
+Nissan,Ariya,SUV,2024,Q2,11200,42990,1.3,BEV,Premium
+Nissan,Ariya,SUV,2024,Q3,10500,42500,1.2,BEV,Premium
+Nissan,Ariya,SUV,2024,Q4,12100,43500,1.4,BEV,Premium
+Rivian,R1T,Truck,2024,Q1,8900,73000,1.1,BEV,Luxury
+Rivian,R1T,Truck,2024,Q2,10200,73000,1.2,BEV,Luxury
+Rivian,R1T,Truck,2024,Q3,9500,72500,1.1,BEV,Luxury
+Rivian,R1T,Truck,2024,Q4,11800,71000,1.4,BEV,Luxury
+Rivian,R1S,SUV,2024,Q1,6200,78000,0.7,BEV,Luxury
+Rivian,R1S,SUV,2024,Q2,7100,78000,0.8,BEV,Luxury
+Rivian,R1S,SUV,2024,Q3,6800,77500,0.8,BEV,Luxury
+Rivian,R1S,SUV,2024,Q4,8400,76000,1.0,BEV,Luxury
+BMW,iX,SUV,2024,Q1,5600,84100,0.7,BEV,Luxury
+BMW,iX,SUV,2024,Q2,6100,83900,0.7,BEV,Luxury
+BMW,iX,SUV,2024,Q3,5900,83500,0.7,BEV,Luxury
+BMW,iX,SUV,2024,Q4,6800,84500,0.8,BEV,Luxury
+Chevrolet,Silverado,Truck,2024,Q1,152000,45500,18.2,ICE,Mass Market
+Chevrolet,Silverado,Truck,2024,Q2,158000,46200,18.8,ICE,Mass Market
+Chevrolet,Silverado,Truck,2024,Q3,145000,46800,17.2,ICE,Mass Market
+Chevrolet,Silverado,Truck,2024,Q4,163000,47100,18.8,ICE,Mass Market
+Honda,CR-V,SUV,2024,Q1,78500,31800,9.4,Hybrid,Mass Market
+Honda,CR-V,SUV,2024,Q2,82100,32100,9.8,Hybrid,Mass Market
+Honda,CR-V,SUV,2024,Q3,76900,32400,9.1,Hybrid,Mass Market
+Honda,CR-V,SUV,2024,Q4,84200,32200,9.7,Hybrid,Mass Market
+Volkswagen,ID.4,SUV,2024,Q1,11200,38995,1.3,BEV,Mass Market
+Volkswagen,ID.4,SUV,2024,Q2,12500,39495,1.5,BEV,Mass Market
+Volkswagen,ID.4,SUV,2024,Q3,10800,38490,1.3,BEV,Mass Market
+Volkswagen,ID.4,SUV,2024,Q4,13200,39990,1.5,BEV,Mass Market
